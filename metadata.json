@@ -1,0 +1,6 @@
+{
+  "name": "Placify-X",
+  "description": "India's first AI-powered placement guarantee program for non-tech careers. Get placed in 30 days or get your money back.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

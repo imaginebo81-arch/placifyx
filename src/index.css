@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-tint: var(--primary-tint);
+  --color-navy: var(--navy);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-soft: var(--soft);
+  --color-base: var(--base);
+  --color-card: var(--card);
+  
+  --color-purple: var(--purple);
+  --color-purple-tint: var(--purple-tint);
+  --color-teal: var(--teal);
+  --color-teal-tint: var(--teal-tint);
+  --color-orange: var(--orange);
+  --color-orange-tint: var(--orange-tint);
+  --color-green: var(--green);
+  --color-green-tint: var(--green-tint);
+  --color-pink: var(--pink);
+  --color-pink-tint: var(--pink-tint);
+  --color-gold: var(--gold);
+  --color-gold-tint: var(--gold-tint);
+
+  --animate-marquee: marquee 25s linear infinite;
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-float-delayed: float 5s ease-in-out infinite 1s;
+  --animate-float-slow: float 6s ease-in-out infinite 2.5s;
+  
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  :root {
+    --primary: #0056D2;
+    --primary-hover: #00419E;
+    --primary-tint: #EAF1FB;
+    --navy: #00255D;
+    --ink: #1F1F1F;
+    --muted: #5B6780;
+    --border: #E4E8EE;
+    --soft: #F5F7FA;
+    --base: #ffffff;
+    --card: #ffffff;
+    
+    --purple: #7A3DE0;
+    --purple-tint: #F1EAFC;
+    --teal: #00838F;
+    --teal-tint: #E2F4F6;
+    --orange: #D3641E;
+    --orange-tint: #FDEFE3;
+    --green: #0F8354;
+    --green-tint: #E6F5EE;
+    --pink: #D6336C;
+    --pink-tint: #FCE9F1;
+    --gold: #B7791F;
+    --gold-tint: #FEF4DE;
+  }
+  
+  .dark {
+    --primary: #599DF5;
+    --primary-hover: #7EBAFB;
+    --primary-tint: rgba(89, 157, 245, 0.15);
+    --navy: #E8EEF7;
+    --ink: #F5F7FA;
+    --muted: #A0AEC0;
+    --border: rgba(255, 255, 255, 0.12);
+    --soft: rgba(255, 255, 255, 0.04);
+    --base: #0A1128; /* deep navy blue */
+    --card: #111A35;
+    
+    --purple: #A78BFA;
+    --purple-tint: rgba(167, 139, 250, 0.15);
+    --teal: #38B2AC;
+    --teal-tint: rgba(56, 178, 172, 0.15);
+    --orange: #F6AD55;
+    --orange-tint: rgba(246, 173, 85, 0.15);
+    --green: #48BB78;
+    --green-tint: rgba(72, 187, 120, 0.15);
+    --pink: #F687B3;
+    --pink-tint: rgba(246, 135, 179, 0.15);
+    --gold: #F6E05E;
+    --gold-tint: rgba(246, 224, 94, 0.15);
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background-color: var(--color-base);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar for horizontal scrolling containers */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
